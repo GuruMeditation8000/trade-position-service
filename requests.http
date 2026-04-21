@@ -1,0 +1,24 @@
+### Health
+GET http://localhost:3000/health
+
+### All open positions
+GET http://localhost:3000/positions
+
+### Single position (case-insensitive)
+GET http://localhost:3000/positions/msft
+
+### Realized P&L by instrument
+GET http://localhost:3000/pnl/realized
+
+### Ingest trade
+POST http://localhost:3000/trades
+Content-Type: application/json
+
+{
+  "id": "T021",
+  "instrument": "AAPL",
+  "direction": "BUY",
+  "quantity": 10,
+  "price": 180,
+  "tradeDate": "2024-03-25"
+}
